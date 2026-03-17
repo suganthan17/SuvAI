@@ -1,0 +1,17 @@
+# Server
+server/.env
+server/__pycache__/
+server/*.pyc
+server/config.py
+
+# Client
+client/node_modules/
+client/dist/
+client/.env
+
+# General
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
